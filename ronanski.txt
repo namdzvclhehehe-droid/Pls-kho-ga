@@ -2055,7 +2055,7 @@ task.spawn(function()
     env.namdzBootLock = os.clock()
     local source
     for _ = 1, 3 do
-        local ok, body = pcall(game.HttpGet, game, "]] .. "https://raw.githubusercontent.com/8uzex/izen/refs/heads/main/script.lua" .. [[")
+        local ok, body = pcall(game.HttpGet, game, "]] .. "https://raw.githubusercontent.com/namdzvclhehehe-droid/Pls-kho-ga/refs/heads/main/messi.txt" .. [[")
         if ok and type(body) == "string" and #body > 0 then
             source = body
             break
